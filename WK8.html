@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Practice Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 40px;
+            color: #333;
+        }
+        .container {
+            max-width: 500px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.15);
+            margin: auto;
+        }
+        h2 {
+            text-align: center;
+            color: green;
+        }
+        button {
+            background: green;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+            width: 100%;
+            font-size: 16px;
+        }
+        button:hover {
+            background: darkgreen;
+        }
+        #output {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #444;
+        }
+        .small-text {
+            color: #666;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+    </style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>JavaScript Demo Page</h2>
+
+    <p class="small-text">Click the button to see results from variables, condition, loop, and functions.</p>
+
+    <button onclick="showMessage()">Click to Run Script</button>
+
+    <div id="output"></div>
+</div>
+
+<script>
+
+// Function that runs when button is clicked
+function showMessage() {
+    let output = document.getElementById("output");
+    output.innerHTML = ""; // clear previous results
+
+    // Variable
+    let UserName = "Bright";
+    console.log(UserName);
+    output.innerHTML += "<p><b>Username:</b> " + UserName + "</p>";
+
+    // Condition
+    let userAge = 20;
+    if (userAge > 18) {
+        output.innerHTML += "<p>User is above 18.</p>";
+    } else {
+        output.innerHTML += "<p>User is NOT above 18.</p>";
+    }
+
+    // Loop
+    output.innerHTML += "<p><b>Loop from 1 to 5:</b></p>";
+    for (let i = 1; i <= 5; i++) {
+        output.innerHTML += i + "<br>";
+        console.log(i);
+    }
+
+    // Greeting function
+    function greet(name) {
+        return "Hello, " + name + "!";
+    }
+
+    output.innerHTML += "<p><b>Greeting:</b> " + greet(UserName) + "</p>";
+}
+</script>
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+  <script src="wk8.js"></script>
+</body>
+</html>
